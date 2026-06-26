@@ -1,0 +1,814 @@
+{
+  "55fd0b39ea6b158c": {
+    "id": "55fd0b39ea6b158c",
+    "text": "Employee Handbook\n        \n        Company policies and procedures\n        \n        Key Details:\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Employee Handbook",
+      "doc_id": "doc_001_Employee_Handbook",
+      "start": 0,
+      "end": 406
+    }
+  },
+  "87718c757f92c2b0": {
+    "id": "87718c757f92c2b0",
+    "text": "Remote Work Policy\n        \n        Guidelines for remote work\n        \n        Key Details:\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Remote Work Policy",
+      "doc_id": "doc_002_Remote_Work_Policy",
+      "start": 0,
+      "end": 402
+    }
+  },
+  "c0e717ef252ebc38": {
+    "id": "c0e717ef252ebc38",
+    "text": "Vacation Policy\n        \n        Annual leave and time off policies\n        \n        Key Details:\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Vacation Policy",
+      "doc_id": "doc_003_Vacation_Policy",
+      "start": 0,
+      "end": 407
+    }
+  },
+  "f3bee8ebaeca34a4": {
+    "id": "f3bee8ebaeca34a4",
+    "text": "Sick Leave Policy\n        \n        Medical leave and sick day policies\n        \n        Key Details:\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Sick Leave Policy",
+      "doc_id": "doc_004_Sick_Leave_Policy",
+      "start": 0,
+      "end": 410
+    }
+  },
+  "7a7268553adb6462": {
+    "id": "7a7268553adb6462",
+    "text": "Onboarding Checklist\n        \n        Step-by-step employee onboarding guide\n        \n        Key Details:\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Onboarding Checklist",
+      "doc_id": "doc_005_Onboarding_Checklist",
+      "start": 0,
+      "end": 416
+    }
+  },
+  "a59c475bc9aae0a3": {
+    "id": "a59c475bc9aae0a3",
+    "text": "Security Policy\n        \n        Information security guidelines\n        \n        Key Details:\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Security Policy",
+      "doc_id": "doc_006_Security_Policy",
+      "start": 0,
+      "end": 406
+    }
+  },
+  "2657d95171ba17fa": {
+    "id": "2657d95171ba17fa",
+    "text": "Code of Conduct\n        \n        Professional behavior expectations\n        \n        Key Details:\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Code of Conduct",
+      "doc_id": "doc_007_Code_of_Conduct",
+      "start": 0,
+      "end": 407
+    }
+  },
+  "dd17b8860538b850": {
+    "id": "dd17b8860538b850",
+    "text": "IT Equipment Policy\n        \n        Laptop and device guidelines\n        \n        Key Details:\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "intern",
+      "source": "IT Equipment Policy",
+      "doc_id": "doc_008_IT_Equipment_Policy",
+      "start": 0,
+      "end": 405
+    }
+  },
+  "2ad1de5fdd603ebc": {
+    "id": "2ad1de5fdd603ebc",
+    "text": "Compensation Policy\n        \n        Salary structure and bonuses\n        \n        Key Details:\n        - Minimum role required: manager\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Compensation Policy",
+      "doc_id": "doc_009_Compensation_Policy",
+      "start": 0,
+      "end": 406
+    }
+  },
+  "45da8daf8d1f7a30": {
+    "id": "45da8daf8d1f7a30",
+    "text": "Software License Policy\n        \n        Approved software and tools list\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Software License Policy",
+      "policy_id": "POL-009",
+      "category": "Software",
+      "doc_id": "doc_009_Software_License_Pol",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "f7157efa2bf69da9": {
+    "id": "f7157efa2bf69da9",
+    "text": "  3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Software License Policy",
+      "policy_id": "POL-009",
+      "category": "Software",
+      "doc_id": "doc_009_Software_License_Pol",
+      "start": 462,
+      "end": 669
+    }
+  },
+  "f9799feafc35208e": {
+    "id": "f9799feafc35208e",
+    "text": "Benefits Guide\n        \n        Health insurance and benefits\n        \n        Key Details:\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        \n        Guidelines:\n        1. All employees must complete required training\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Benefits Guide",
+      "doc_id": "doc_010_Benefits_Guide",
+      "start": 0,
+      "end": 403
+    }
+  },
+  "5cd93a2f7f218672": {
+    "id": "5cd93a2f7f218672",
+    "text": "Data Privacy Policy\n        \n        GDPR and data protection compliance\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Data Privacy Policy",
+      "policy_id": "POL-010",
+      "category": "Data",
+      "doc_id": "doc_010_Data_Privacy_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "a61ea2efff15a3eb": {
+    "id": "a61ea2efff15a3eb",
+    "text": " 3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Data Privacy Policy",
+      "policy_id": "POL-010",
+      "category": "Data",
+      "doc_id": "doc_010_Data_Privacy_Policy",
+      "start": 462,
+      "end": 668
+    }
+  },
+  "6eb8ea2ddb116c4a": {
+    "id": "6eb8ea2ddb116c4a",
+    "text": "Performance Review Process\n        \n        Annual performance evaluation guidelines\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicate",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Performance Review Process",
+      "policy_id": "POL-011",
+      "category": "Performance",
+      "doc_id": "doc_011_Performance_Review_P",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "5d2664c08f00f1b1": {
+    "id": "5d2664c08f00f1b1",
+    "text": "ager\n        3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Performance Review Process",
+      "policy_id": "POL-011",
+      "category": "Performance",
+      "doc_id": "doc_011_Performance_Review_P",
+      "start": 462,
+      "end": 680
+    }
+  },
+  "960738119d06b116": {
+    "id": "960738119d06b116",
+    "text": "Training Program\n        \n        Professional development and training opportunities\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Training Program",
+      "policy_id": "POL-012",
+      "category": "Training",
+      "doc_id": "doc_012_Training_Program",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "a7048efe82bc59f4": {
+    "id": "a7048efe82bc59f4",
+    "text": "ger\n        3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Training Program",
+      "policy_id": "POL-012",
+      "category": "Training",
+      "doc_id": "doc_012_Training_Program",
+      "start": 462,
+      "end": 679
+    }
+  },
+  "e75bcf3a877335e6": {
+    "id": "e75bcf3a877335e6",
+    "text": "Travel Policy\n        \n        Business travel booking and reimbursement\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Travel Policy",
+      "policy_id": "POL-013",
+      "category": "Travel",
+      "doc_id": "doc_013_Travel_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "0a1a6cb7bb417e24": {
+    "id": "0a1a6cb7bb417e24",
+    "text": " 3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Travel Policy",
+      "policy_id": "POL-013",
+      "category": "Travel",
+      "doc_id": "doc_013_Travel_Policy",
+      "start": 462,
+      "end": 668
+    }
+  },
+  "36fb489337ed9e56": {
+    "id": "36fb489337ed9e56",
+    "text": "Expense Reimbursement\n        \n        How to submit expense reports\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n    ",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Expense Reimbursement",
+      "policy_id": "POL-014",
+      "category": "Expense",
+      "doc_id": "doc_014_Expense_Reimbursemen",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "ba9d3421d807eac6": {
+    "id": "ba9d3421d807eac6",
+    "text": "Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Expense Reimbursement",
+      "policy_id": "POL-014",
+      "category": "Expense",
+      "doc_id": "doc_014_Expense_Reimbursemen",
+      "start": 462,
+      "end": 664
+    }
+  },
+  "7db0cd4621f2434f": {
+    "id": "7db0cd4621f2434f",
+    "text": "Meeting Policy\n        \n        Meeting scheduling and attendance guidelines\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via emai",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Meeting Policy",
+      "policy_id": "POL-015",
+      "category": "Meeting",
+      "doc_id": "doc_015_Meeting_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "7cfeccca38ed616f": {
+    "id": "7cfeccca38ed616f",
+    "text": "   3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Meeting Policy",
+      "policy_id": "POL-015",
+      "category": "Meeting",
+      "doc_id": "doc_015_Meeting_Policy",
+      "start": 462,
+      "end": 670
+    }
+  },
+  "8bab067bce05633a": {
+    "id": "8bab067bce05633a",
+    "text": "Communication Guidelines\n        \n        Email and Slack best practices\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n  ",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Communication Guidelines",
+      "policy_id": "POL-016",
+      "category": "Communication",
+      "doc_id": "doc_016_Communication_Guidel",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "2a0d4b71e534a252": {
+    "id": "2a0d4b71e534a252",
+    "text": ". Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Communication Guidelines",
+      "policy_id": "POL-016",
+      "category": "Communication",
+      "doc_id": "doc_016_Communication_Guidel",
+      "start": 462,
+      "end": 666
+    }
+  },
+  "fa4df13f45ccb4f5": {
+    "id": "fa4df13f45ccb4f5",
+    "text": "Project Management\n        \n        Agile methodology and project management tools\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated ",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Project Management",
+      "policy_id": "POL-017",
+      "category": "Project",
+      "doc_id": "doc_017_Project_Management",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "a562cdd4865e4743": {
+    "id": "a562cdd4865e4743",
+    "text": "er\n        3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Project Management",
+      "policy_id": "POL-017",
+      "category": "Project",
+      "doc_id": "doc_017_Project_Management",
+      "start": 462,
+      "end": 678
+    }
+  },
+  "5793351a693ab5f3": {
+    "id": "5793351a693ab5f3",
+    "text": "Code Review Process\n        \n        Peer code review standards and practices\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via e",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Code Review Process",
+      "policy_id": "POL-018",
+      "category": "Code",
+      "doc_id": "doc_018_Code_Review_Process",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "33709a9a8fe73983": {
+    "id": "33709a9a8fe73983",
+    "text": "      3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Code Review Process",
+      "policy_id": "POL-018",
+      "category": "Code",
+      "doc_id": "doc_018_Code_Review_Process",
+      "start": 462,
+      "end": 673
+    }
+  },
+  "d6d7df18242eb3e7": {
+    "id": "d6d7df18242eb3e7",
+    "text": "Deployment Process\n        \n        CI/CD and deployment procedures\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n     ",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Deployment Process",
+      "policy_id": "POL-019",
+      "category": "Deployment",
+      "doc_id": "doc_019_Deployment_Process",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "05fcab1be4b05c98": {
+    "id": "05fcab1be4b05c98",
+    "text": "olicy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Deployment Process",
+      "policy_id": "POL-019",
+      "category": "Deployment",
+      "doc_id": "doc_019_Deployment_Process",
+      "start": 462,
+      "end": 663
+    }
+  },
+  "0ff6ba6887d1c7d2": {
+    "id": "0ff6ba6887d1c7d2",
+    "text": "Database Access\n        \n        Database connection and query guidelines\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Database Access",
+      "policy_id": "POL-020",
+      "category": "Database",
+      "doc_id": "doc_020_Database_Access",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "a1b68bae19aa3f92": {
+    "id": "a1b68bae19aa3f92",
+    "text": "  3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Database Access",
+      "policy_id": "POL-020",
+      "category": "Database",
+      "doc_id": "doc_020_Database_Access",
+      "start": 462,
+      "end": 669
+    }
+  },
+  "db370ba82615fa15": {
+    "id": "db370ba82615fa15",
+    "text": "API Development\n        \n        API design patterns and documentation\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n  ",
+    "metadata": {
+      "min_role": "employee",
+      "source": "API Development",
+      "policy_id": "POL-021",
+      "category": "API",
+      "doc_id": "doc_021_API_Development",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "3e82f3ea36469ba2": {
+    "id": "3e82f3ea36469ba2",
+    "text": ". Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "API Development",
+      "policy_id": "POL-021",
+      "category": "API",
+      "doc_id": "doc_021_API_Development",
+      "start": 462,
+      "end": 666
+    }
+  },
+  "1dd503f5c741fad5": {
+    "id": "1dd503f5c741fad5",
+    "text": "Testing Standards\n        \n        Unit and integration testing requirements\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via em",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Testing Standards",
+      "policy_id": "POL-022",
+      "category": "Testing",
+      "doc_id": "doc_022_Testing_Standards",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "da5a0071cba6e41c": {
+    "id": "da5a0071cba6e41c",
+    "text": "     3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Testing Standards",
+      "policy_id": "POL-022",
+      "category": "Testing",
+      "doc_id": "doc_022_Testing_Standards",
+      "start": 462,
+      "end": 672
+    }
+  },
+  "a42f3c40bfaf47fa": {
+    "id": "a42f3c40bfaf47fa",
+    "text": "Documentation Guide\n        \n        Technical documentation standards\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n  ",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Documentation Guide",
+      "policy_id": "POL-023",
+      "category": "Documentation",
+      "doc_id": "doc_023_Documentation_Guide",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "b11e60d1faaea09c": {
+    "id": "b11e60d1faaea09c",
+    "text": ". Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Documentation Guide",
+      "policy_id": "POL-023",
+      "category": "Documentation",
+      "doc_id": "doc_023_Documentation_Guide",
+      "start": 462,
+      "end": 666
+    }
+  },
+  "d697dcba2820e325": {
+    "id": "d697dcba2820e325",
+    "text": "Incident Response\n        \n        Handling production incidents and outages\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via em",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Incident Response",
+      "policy_id": "POL-024",
+      "category": "Incident",
+      "doc_id": "doc_024_Incident_Response",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "a5128347c9a0f8bf": {
+    "id": "a5128347c9a0f8bf",
+    "text": "     3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Incident Response",
+      "policy_id": "POL-024",
+      "category": "Incident",
+      "doc_id": "doc_024_Incident_Response",
+      "start": 462,
+      "end": 672
+    }
+  },
+  "87e3d233ea3aece1": {
+    "id": "87e3d233ea3aece1",
+    "text": "Backup Policy\n        \n        Data backup and recovery procedures\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n      ",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Backup Policy",
+      "policy_id": "POL-025",
+      "category": "Backup",
+      "doc_id": "doc_025_Backup_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "d4870d3575942535": {
+    "id": "d4870d3575942535",
+    "text": "licy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Backup Policy",
+      "policy_id": "POL-025",
+      "category": "Backup",
+      "doc_id": "doc_025_Backup_Policy",
+      "start": 462,
+      "end": 662
+    }
+  },
+  "d034ea08d669c997": {
+    "id": "d034ea08d669c997",
+    "text": "Access Control\n        \n        User permissions and role management\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: manager\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n     ",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Access Control",
+      "policy_id": "POL-026",
+      "category": "Access",
+      "doc_id": "doc_026_Access_Control",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "cfe8e0182f18c201": {
+    "id": "cfe8e0182f18c201",
+    "text": "olicy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Access Control",
+      "policy_id": "POL-026",
+      "category": "Access",
+      "doc_id": "doc_026_Access_Control",
+      "start": 462,
+      "end": 663
+    }
+  },
+  "7ecf62177b58576e": {
+    "id": "7ecf62177b58576e",
+    "text": "Audit Policy\n        \n        Security and compliance auditing\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: manager\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n        4. ",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Audit Policy",
+      "policy_id": "POL-027",
+      "category": "Audit",
+      "doc_id": "doc_027_Audit_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "d2b7cd45e90583a0": {
+    "id": "d2b7cd45e90583a0",
+    "text": "updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Audit Policy",
+      "policy_id": "POL-027",
+      "category": "Audit",
+      "doc_id": "doc_027_Audit_Policy",
+      "start": 462,
+      "end": 657
+    }
+  },
+  "cb9f41ca07fe9e61": {
+    "id": "cb9f41ca07fe9e61",
+    "text": "Confidentiality Agreement\n        \n        Non-disclosure and confidentiality\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via ema",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Confidentiality Agreement",
+      "policy_id": "POL-028",
+      "category": "Confidentiality",
+      "doc_id": "doc_028_Confidentiality_Agre",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "3754dbd2db8f80c9": {
+    "id": "3754dbd2db8f80c9",
+    "text": "    3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Confidentiality Agreement",
+      "policy_id": "POL-028",
+      "category": "Confidentiality",
+      "doc_id": "doc_028_Confidentiality_Agre",
+      "start": 462,
+      "end": 671
+    }
+  },
+  "d898aeef9bebeaad": {
+    "id": "d898aeef9bebeaad",
+    "text": "Social Media Policy\n        \n        Company social media usage guidelines\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Social Media Policy",
+      "policy_id": "POL-029",
+      "category": "Social",
+      "doc_id": "doc_029_Social_Media_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "4d47ac1e214245c2": {
+    "id": "4d47ac1e214245c2",
+    "text": " 3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Social Media Policy",
+      "policy_id": "POL-029",
+      "category": "Social",
+      "doc_id": "doc_029_Social_Media_Policy",
+      "start": 462,
+      "end": 668
+    }
+  },
+  "49643701e3a98aa4": {
+    "id": "49643701e3a98aa4",
+    "text": "Workplace Safety\n        \n        Office and workplace safety procedures\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n  ",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Workplace Safety",
+      "policy_id": "POL-030",
+      "category": "Workplace",
+      "doc_id": "doc_030_Workplace_Safety",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "02cf0cbdb6ecda5c": {
+    "id": "02cf0cbdb6ecda5c",
+    "text": ". Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Workplace Safety",
+      "policy_id": "POL-030",
+      "category": "Workplace",
+      "doc_id": "doc_030_Workplace_Safety",
+      "start": 462,
+      "end": 666
+    }
+  },
+  "64660c082e3d8071": {
+    "id": "64660c082e3d8071",
+    "text": "Diversity Policy\n        \n        Diversity and inclusion initiatives\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: intern\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n     ",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Diversity Policy",
+      "policy_id": "POL-031",
+      "category": "Diversity",
+      "doc_id": "doc_031_Diversity_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "b7dfeabcb1f8bc77": {
+    "id": "b7dfeabcb1f8bc77",
+    "text": "olicy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "intern",
+      "source": "Diversity Policy",
+      "policy_id": "POL-031",
+      "category": "Diversity",
+      "doc_id": "doc_031_Diversity_Policy",
+      "start": 462,
+      "end": 663
+    }
+  },
+  "4d2e42db12a91cf5": {
+    "id": "4d2e42db12a91cf5",
+    "text": "Compensation Policy\n        \n        Salary structure and bonus programs\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: manager\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n ",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Compensation Policy",
+      "policy_id": "POL-032",
+      "category": "Compensation",
+      "doc_id": "doc_032_Compensation_Policy",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "db420ad20c52ef71": {
+    "id": "db420ad20c52ef71",
+    "text": "3. Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Compensation Policy",
+      "policy_id": "POL-032",
+      "category": "Compensation",
+      "doc_id": "doc_032_Compensation_Policy",
+      "start": 462,
+      "end": 667
+    }
+  },
+  "29eb4994d2ddf780": {
+    "id": "29eb4994d2ddf780",
+    "text": "Benefits Guide\n        \n        Health insurance and employee benefits\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: employee\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n  ",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Benefits Guide",
+      "policy_id": "POL-033",
+      "category": "Benefits",
+      "doc_id": "doc_033_Benefits_Guide",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "27fa8f748475085b": {
+    "id": "27fa8f748475085b",
+    "text": ". Policy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "employee",
+      "source": "Benefits Guide",
+      "policy_id": "POL-033",
+      "category": "Benefits",
+      "doc_id": "doc_033_Benefits_Guide",
+      "start": 462,
+      "end": 666
+    }
+  },
+  "e0ac828f00b60873": {
+    "id": "e0ac828f00b60873",
+    "text": "Performance Bonus\n        \n        Performance-based bonus criteria\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: manager\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n      ",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Performance Bonus",
+      "policy_id": "POL-034",
+      "category": "Performance",
+      "doc_id": "doc_034_Performance_Bonus",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "127ecaa8fd4468ed": {
+    "id": "127ecaa8fd4468ed",
+    "text": "licy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Performance Bonus",
+      "policy_id": "POL-034",
+      "category": "Performance",
+      "doc_id": "doc_034_Performance_Bonus",
+      "start": 462,
+      "end": 662
+    }
+  },
+  "ed9610d9098feb24": {
+    "id": "ed9610d9098feb24",
+    "text": "Equity Grants\n        \n        Stock option and equity compensation\n        \n        Key Details:\n        - Policy applies to all employees\n        - Minimum role required: manager\n        - Effective date: January 2024\n        - Review cycle: Annual\n        - Owner: HR Department\n        \n        Detailed Guidelines:\n        1. All employees must complete required training on this policy\n        2. Questions should be directed to HR or manager\n        3. Policy updates will be communicated via email\n      ",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Equity Grants",
+      "policy_id": "POL-035",
+      "category": "Equity",
+      "doc_id": "doc_035_Equity_Grants",
+      "start": 0,
+      "end": 512
+    }
+  },
+  "2b61aa1982f97128": {
+    "id": "2b61aa1982f97128",
+    "text": "licy updates will be communicated via email\n        4. Violations may result in disciplinary action\n        \n        This policy is designed to ensure consistency and fairness across the organization.",
+    "metadata": {
+      "min_role": "manager",
+      "source": "Equity Grants",
+      "policy_id": "POL-035",
+      "category": "Equity",
+      "doc_id": "doc_035_Equity_Grants",
+      "start": 462,
+      "end": 662
+    }
+  }
+}
